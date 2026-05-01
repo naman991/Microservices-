@@ -3,6 +3,7 @@ kind: Ingress
 metadata:
   name: auth-ingress
 spec:
+  ingressClassName: nginx
   rules:
     - host: auth.local
       http:
